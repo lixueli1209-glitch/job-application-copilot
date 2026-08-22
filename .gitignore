@@ -1,0 +1,9 @@
+.local-data/
+dist/
+web-dist/
+node_modules/
+.pnpm-store/
+.env
+.env.*
+*.log
+coverage/

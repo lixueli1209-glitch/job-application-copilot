@@ -1,0 +1,19 @@
+.side-nav {
+  position: sticky;
+  top: 10px;
+  align-self: flex-start;
+  flex: 0 0 72px;
+  z-index: 20;
+}
+
+.profile-shell {
+  height: 100vh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.profile-main {
+  height: 100vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}

@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap');
+
+:root{
+  --ink:#292923;
+  --muted:#77766e;
+  --line:#deddd5;
+  --green:#65745f;
+  --green-soft:#edf0e8;
+  --amber:#987339;
+  --amber-soft:#f5ecd8;
+  --red:#9a5f57;
+  --panel:#fdfcf8;
+  --acid:#d6bd67;
+  --paper:#fdfcf8;
+  --canvas:#eeede7;
+  --sage:#aab8a0;
+  --blue:#a4b5c2;
+  --orange:#cf9562;
+  --ming:"汇文明朝体","Huiwen-mincho","Noto Serif SC","Source Han Serif SC","Songti SC",serif;
+}
+
+body{
+  background:#ecebe5;
+  background-image:none;
+}
+
+.app-shell,.editor-shell{background:#ecebe5;padding:10px;gap:8px}
+.main,.editor-main{height:calc(100vh - 20px);border-radius:17px;background:var(--paper);box-shadow:0 5px 18px #45443e12}
+.side-nav{height:calc(100vh - 20px);border-radius:16px;background:var(--paper);border-color:#d6d5ce;box-shadow:none}
+.brand{font-family:var(--ming);font-size:23px;font-weight:600;transform:none}
+.brand:after{height:3px;background:#d6bd67;bottom:1px}
+.side-nav .nav-active{background:#eee9d9;border-color:#85837a;box-shadow:1px 2px 0 #aaa79d;transform:none}
+
+.title-side h1,.editor-title h1,.modal h2,.panel-heading h2,.evidence-title h2,
+.requirement-card h3,.evidence-card h3,.change-card p,.group-title span,
+.tabs button,.rail-tabs button,.inspector-tabs button,.page-canvas>header h1,
+.page-canvas section>h2,.item-heading h3{
+  font-family:var(--ming);
+  font-style:normal;
+}
+.title-side h1,.editor-title h1{font-weight:600;letter-spacing:.02em}
+.jd-text{font-family:var(--ming);font-size:13px;line-height:1.8}
+.resume-item li{font-family:var(--ming);font-size:10.5px}
+
+.primary{background:#e4d28d;border-color:#5e5c54;color:#292923;box-shadow:1px 2px 0 #8f8c82}
+.primary:hover{background:#ddc77b;box-shadow:1px 1px 0 #8f8c82}
+.demo-badge{background:#eee2b6;border-color:#aaa078}
+.fresh,.saved{background:#f3f1e9;border-color:#aaa89f}
+.fresh i{background:#aab8a0;border-color:#667161}
+.stepper .done span{background:#aab8a0;border-color:#667161;color:#fff}
+.tabs .selected,.rail-tabs .active,.inspector-tabs .active{border-bottom-color:#d6bd67;box-shadow:0 1px 0 #aaa79d}
+.tabs span,.group-title small,.inspector-tabs span{background:#eee4bd;border-color:#c8b97e}
+
+.jd-text .highlight{background:#f2e8bd;box-shadow:4px 0 0 #f2e8bd,-4px 0 0 #f2e8bd}
+.requirement-card.selected,.change-card.selected{border-color:#76736a;box-shadow:2px 3px 0 #ded2a6}
+.chips span,.keyword-cloud span{border-bottom-color:#d9c985;background:#f2f0e9}
+.match.strong,.review-tag.safe{background:#e7ece3;color:#52634e}
+.match.partial,.review-tag.review_required{background:#f4ead4;color:#846536}
+.match.unsupported,.review-tag.blocked{background:#f3e2df;color:#8e554e}
+.ring{background:conic-gradient(#aab8a0 var(--score),#e7e5de 0);border-color:#77746b}
+.evidence-icon{background:#e7e2cf;border-color:#817d70;transform:none}
+.evidence-panel{background-image:none}
+.gap-state{background:#f8f2e3;border-color:#918b7d}
+.action-footer{left:90px;right:10px;bottom:10px;border-color:#aaa79e;border-radius:0 0 16px 16px;box-shadow:0 -4px 14px #37362f0a}
+
+.canvas-wrap{background-color:#ecebe5;background-image:radial-gradient(#c9c7be 1px,transparent 1px)}
+.page-canvas{background:#fffefa;box-shadow:3px 5px 0 #ceccc4,0 0 0 1px #c7c5bd}
+.page-canvas section>h2:after{height:3px;background:#d6bd67}
+.resume-item li.focused{background:#f1ead0;box-shadow:1px 2px 0 #8f8b7d}
+.outline-item.selected{background:#eee7cc;border-color:#878278;box-shadow:1px 2px 0 #aaa69a}
+.accept-safe{background:#edf0e8;border-color:#858c80;color:#525f50}
+.diff.after{background:#edf0e8}.diff.before{background:#f5e7e3}
+.change-summary div:nth-child(1){border-top:3px solid #a4b5c2}
+.change-summary div:nth-child(2){border-top:3px solid #d6bd67}
+.change-summary div:nth-child(3){border-top:3px solid #c58f86}
+
+.modal-backdrop{background:#3d3c3654}
+.modal{background:#fdfcf8;border-color:#7f7c72;border-radius:15px;box-shadow:4px 5px 0 #c7c0a7}
+.modal-note,.blocked-note{background:#f6efdc;border-color:#948d7e}
+.toast{background:#ebe2bd;color:#292923;border-color:#777269;box-shadow:2px 3px 0 #aaa394}
+.validation-tray{left:90px;right:10px;bottom:10px;border-color:#9b817d;box-shadow:3px 4px 0 #d6c2bc}
+.validation-issue{background:#f5e7e3;border-color:#9b817d}
+.editor-actions .primary:disabled{background:#e5e3dc;border-color:#aaa79e;color:#8c8a83;box-shadow:1px 2px 0 #c6c3bb}
+
+@media(max-width:1279px){.action-footer,.validation-tray{left:90px;right:10px}.main,.editor-main,.side-nav{height:calc(100vh - 20px)}}
